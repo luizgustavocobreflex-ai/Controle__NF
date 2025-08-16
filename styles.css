@@ -1,0 +1,112 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d1b2a;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 100px;
+  color: #fff;
+}
+
+.header-logo {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.header-logo img {
+  max-width: 160px;
+  height: auto;
+  filter: drop-shadow(0 0 3px rgba(255,255,255,0.7));
+}
+
+.screen {
+  display: none;
+  width: 90%;
+  max-width: 420px;
+  margin-top: 20px;
+}
+
+.screen.active { display: block; }
+
+.card {
+  background: #142d4c;
+  padding: 40px 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  color: #e0e6f2;
+  position: relative;
+}
+
+h1 { margin-bottom: 24px; color: #a9d6e5; font-weight: 700; }
+
+input, textarea {
+  width: 100%;
+  padding: 14px 12px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #3a5a78;
+  font-size: 16px;
+  background: #1b3a61;
+  color: #e0e6f2;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+textarea { resize: vertical; }
+
+input::placeholder, textarea::placeholder { color: #a9cce3; }
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #58a6ff;
+  background-color: #2a4f85;
+  box-shadow: 0 0 8px rgba(88, 166, 255, 0.7);
+}
+
+button {
+  width: 100%;
+  background: #1f4e79;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button:hover { background: #3a72b9; }
+
+.btn-logout { margin-top: 30px; background: #bb2d3b; }
+.btn-logout:hover { background: #d9444f; }
+
+.error-msg { color: #ff6b6b; margin-top: 12px; font-weight: 600; min-height: 22px; }
+.message { margin-top: 14px; font-weight: 600; min-height: 22px; color: #bcd4ec; }
+
+a { text-decoration: none; color: #58a6ff; font-size: 14px; }
+a:hover { text-decoration: underline; }
+
+/* Menu */
+.menu-buttons { display: flex; flex-direction: column; gap: 15px; }
+.menu-buttons button { padding: 16px; font-size: 18px; border-radius: 12px; }
+.menu-buttons button:hover { background: #3a72b9; }
+
+/* Lista de pedidos - cartões */
+#lista-pedidos { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; }
+#lista-pedidos li {
+  background: #1b3a61;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+  transition: transform 0.2s ease;
+}
+#lista-pedidos li:hover { transform: translateY(-4px); }
+#lista-pedidos strong { color: #a9d6e5; }
+#lista-pedidos small { display: block; margin-top: 10px; color: #bcd4ec; }

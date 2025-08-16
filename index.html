@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistema de Embarque</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+   <!-- Tela de Motivo de Duplicação -->
+  <section id="duplicacao-screen" class="screen">
+    <div class="card">
+      <h1>Motivo para Duplicação da NF</h1>
+      <textarea id="motivo-duplicacao-input" placeholder="Digite o motivo da duplicação..." rows="4"></textarea>
+      <button id="btn-confirmar-duplicacao">Confirmar Duplicação</button>
+      <button id="btn-cancelar-duplicacao" class="btn-logout">Cancelar</button>
+    </div>
+  </section>
+
+  <!-- Logo -->
+  <header class="header-logo">
+    <img src="logo.png" alt="Logo" />
+  </header>
+
+  <!-- Tela de Login -->
+  <section id="login-screen" class="screen active">
+    <div class="card">
+      <h1>Login</h1>
+      <input type="text" id="usuario" placeholder="Usuário" autocomplete="off" />
+      <input type="password" id="senha" placeholder="Senha" autocomplete="off" />
+      <button id="btn-login">Entrar</button>
+      <p id="login-error" class="error-msg"></p>
+      <p><a href="#" id="link-register">Novo usuário? Cadastre-se</a></p>
+    </div>
+  </section>
+
+  <!-- Tela de Cadastro -->
+  <section id="register-screen" class="screen">
+    <div class="card">
+      <h1>Cadastrar Novo Usuário</h1>
+      <input type="text" id="novo-usuario" placeholder="Novo usuário" autocomplete="off" />
+      <input type="password" id="nova-senha" placeholder="Senha" autocomplete="off" />
+      <button id="btn-register">Cadastrar</button>
+      <p id="register-msg" class="message"></p>
+      <button id="btn-voltar-login" class="btn-logout">Voltar</button>
+    </div>
+  </section>
+
+  <!-- Tela Menu -->
+  <section id="menu-screen" class="screen">
+    <div class="card">
+      <h1>Menu</h1>
+      <div class="menu-buttons">
+        <button id="btn-nf-menu">Registrar NFs</button>
+        <button id="btn-separacao-menu">Controle de Separação</button>
+      </div>
+      <button id="btn-logout" class="btn-logout">Sair</button>
+    </div>
+  </section>
+
+  <!-- Tela Registro NF -->
+  <section id="nf-screen" class="screen">
+    <div class="card">
+      <h1>Registro Saídas NFs</h1>
+      <input type="text" id="nf-input" placeholder="Digite o número da NF" autocomplete="off" />
+      <button id="btn-send-nf">Registrar NF</button>
+      <p id="nf-msg" class="message"></p>
+      <button id="btn-voltar-menu2" class="btn-logout">Voltar</button>
+    </div>
+  </section>
+
+  <!-- Tela Controle de Separação -->
+  <section id="separacao-screen" class="screen">
+    <div class="card">
+      <h1>Controle de Separação</h1>
+      <input type="text" id="pedido-input" placeholder="Número do Pedido" autocomplete="off" />
+      <textarea id="itens-input" placeholder="Itens separados (separe por ponto e vírgula)" rows="4"></textarea>
+      <button id="btn-send-pedido">Registrar Separação</button>
+      <p id="pedido-msg" class="message"></p>
+
+      <input type="text" id="search-pedido" placeholder="Pesquisar pedidos, itens ou usuário" autocomplete="off" />
+      <ul id="lista-pedidos"></ul>
+
+      <button id="btn-voltar-menu" class="btn-logout">Voltar</button>
+    </div>
+  </section>
+
+  <!-- Tela para Inserir Motivo da Duplicação -->
+  <section id="motivo-screen" class="screen">
+    <div class="card">
+      <h1>Motivo para Duplicação</h1>
+      <textarea id="motivo-input" placeholder="Digite o motivo da duplicação..." rows="4"></textarea>
+      <button id="btn-submit-motivo">Enviar Motivo</button>
+      <button id="btn-cancelar" class="btn-logout">Cancelar</button>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
